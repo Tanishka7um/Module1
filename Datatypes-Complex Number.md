@@ -18,7 +18,8 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## Output
 
-<img width="878" height="255" alt="Screenshot 2026-12-16 105823" src="https://github.com/user-attachments/assets/cf97792c-e844-4be6-8cf0-96be7cd50ae1" />
+<img width="911" height="152" alt="Screenshot 2026-12-16 105906" src="https://github.com/user-attachments/assets/d74cff65-e65c-46d9-9c02-2d31cb9206e1" />
+
 
 ## Result
 Thus, the program is executed successfully.
